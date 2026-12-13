@@ -1,0 +1,19 @@
+"AI agents write better code than humans. They even keep the documentation up to date."
+
+I read that on LinkedIn last week. The comments were more honest than the post.
+
+I use AI agents every day. They're fast, and the code is often fine. But "often fine", written very quickly and in large amounts, comes with a bill:
+
+→ The agent writes slightly wrong docs. The next session believes them. Small mistakes become the foundation for the next change.
+→ Writing a 1,500-line PR takes minutes. Reviewing it properly takes hours. So either review becomes the whole job, or nobody really reviews it.
+→ The same agent writes the code and the tests. Everything is green. That tells you very little.
+→ "Own your code" is good advice, but you can't own code nobody on the team understands.
+
+Agents don't remove work. They move it: from writing to reviewing, from today to six months from now, and from whoever typed the prompt to whoever gets paged at 3 AM.
+
+I wrote down how that bill builds up month by month, and what to do about it:
+https://www.tighov.link/ai-agents-write-the-code-you-pay-for-it-later.html
+
+Has your team started paying it yet?
+
+#AI #SoftwareEngineering #TechnicalDebt #AIAgents
