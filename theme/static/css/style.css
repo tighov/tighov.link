@@ -39,6 +39,7 @@ a { color: var(--accent-dark); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
 img { max-width: 100%; display: block; }
+[hidden] { display: none !important; }
 
 /* ── Layout wrapper ───────────────────────────────────────── */
 .site-wrap {
