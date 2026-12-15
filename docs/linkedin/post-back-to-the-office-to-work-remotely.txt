@@ -1,0 +1,30 @@
+We went back to the office. To work remotely.
+
+An hour of commuting. Noise-cancelling headphones on. Then a Teams call with someone sitting two desks away.
+
+And somehow, this is an improvement.
+
+Let's do the math on "just three days a week":
+
+2 hours of commuting a day
+× 3 office days
+× 48 weeks
+= 288 hours a year
+
+That's 36 working days. Spent getting to the same laptop.
+
+The usual answer is culture. And yes, I enjoy having lunch with colleagues and meeting the people behind the Slack messages.
+
+But if you have to enforce culture through mandatory attendance, it isn't culture. It's compliance.
+
+Attendance is easy to measure. Meaningful work is much harder. I sometimes wonder if that's what this whole discussion is really about.
+
+I'm not against offices. Keep them open for the people who prefer them. Meet in person when there's a genuine reason to.
+
+Just make it optional.
+
+My Kubernetes cluster doesn't care where I'm sitting.
+
+What was the last thing you did in the office that you couldn't have done from home?
+
+#RemoteWork #ReturnToOffice #DevOps
